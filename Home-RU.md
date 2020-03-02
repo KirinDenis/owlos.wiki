@@ -1,8 +1,8 @@
 Oб проекте OWLOS
 
-Возможности
+[Возможности](https://github.com/KirinDenis/owlos/wiki/Features-RU)
 
-Как установить 
+[Как установить](https://github.com/KirinDenis/owlos/wiki/How-to-install-RU)
 
 Как настроить 
 
