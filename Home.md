@@ -1,40 +1,36 @@
-[Документация на русском языке здесь] (https://github.com/KirinDenis/owlos/wiki/Home-RU)
+[Документация на русском языке здесь](https://github.com/KirinDenis/owlos/wiki/Home-RU)
 # OWLOS
-### network operating system with [open source] (# Open-Source) for managing IoT devices.
-OWLOS supports:
-- [RESTful, MQTT, OTA protocols] (# Network-protocols)
-- [Built-in programming language] (# Battle-Hamster-Script)
-- [Multitasking] (# Multitask)
-- [Cross-platform graphical user interface (UI)] (# UI)
-- [Architecture based on device drivers] (# Drivers)
+### [open source](#Open-Source) network operating system for managing IoT devices.
+OWLOS includes:
+- [RESTful, MQTT, OTA protocols supporting](#Network-protocols)
+- [Built-in script programming language](#Battle-Hamster-Script)
+- [Multitasking](#Multitasking)
+- [Cross-platform user interface (UI)](#UI)
+- [Architecture based on device's drivers](#Drivers)
 
-[Key Benefits] (Features-RU) | [Easy Installation] (How-to-install-RU) | [Operating Modes] (Usage-modes-RU) | [License] (https://github.com/KirinDenis/owlos/blob/master/LICENSE)
+[Features](Features-EN) | [Easy Installation](How-to-install-EN) | [Usages Modes](Usage-modes-RU) | [License](https://github.com/KirinDenis/owlos/blob/master/LICENSE)
 
-### Open Source
-## Free software
-Developed by an open community of free developers, on a voluntary basis. Available for study and
+## Open Source
+Developed by community of free developers, on a voluntary basis. Available for study and
 non-commercial use. Distributed in accordance with the free and open source software development model.
 
 ### Network protocols
 ## Supports RESTful, MQTT, OTA protocols.
-- RESTful server provides full-featured APIs for managing OWLOS.
-- MQTT agent exchanges data between devices on the network.
-- OTA allows you to update OWLOS over the network.
+- RESTful server provides full-featured APIs for managing OWLOS IoT devices.
+- MQTT agent publish IoT data on the broker.
+- OTA allows to update OWLOS over the network.
 
 ### Battle Hamster Script
 ## Built-in programming language
-Battle Hamster Script is a simple and affordable programming language for developing IoT micro-programs executed by a microcontroller.
-Typically, such micro-programs control connected devices.
+Battle Hamster Script is a simple programming language for developing IoT micro-programs executed by a microcontroller. Typically, micro-programs manage IoT devices.
 
-### Multitask
 ## Multitasking
-In one Loop () of a microcontroller, several micro-programs can be executed. With the ability to control their priority, stop and start.
+In one microcontroller's Loop() cycle, several micro-programs can be executed. With the ability to control their priority, start, stop and debug execution process. 
 
 ### UI
-## Cross-platform graphical user interface.
-OWLOS package includes cross-platform compatible user interface package
-c Linux, FreeBSD, Windows, MacOS, Android, iOS, and with most other network operating systems.
+## Cross-platform user interface.
+OWLOS package includes cross-platform graphical user interface compatible with Linux, FreeBSD, Windows, MacOS, Android, iOS, and with most other network operating systems.
 
-### Drivers
-## Architecture based on device drivers
-OWLOS architecture is built on the principles of using dynamic device drivers. That allows you to change the circuit of devices connected to the microcontroller and their use without re-flashing.
+
+### Architecture based on device drivers
+OWLOS architecture is built on the principles of using dynamic device drivers. That allows to change the set of phisycal devices connected to the microcontroller, without firmware update.
