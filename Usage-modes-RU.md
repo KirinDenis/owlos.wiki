@@ -19,7 +19,7 @@ IoT применим во множестве областей - от управ�
 ![OWLOS в режиме WiFi станции с файлами UI](https://github.com/KirinDenis/owlos/blob/master/OWLOSResource/images/owlos_scheme_WiFISTusage.jpg)
 
 4. OWLOS WiFi в режиме точки доступа, файлы UI находятся на стороне (необходим WiFi роутер) клиента - клиент любое устройство с доступом к WiFi и браузером. (Работает быстро, но на стороне клиента должна быть копия всех UI файлов)
-![OWLOS в режиме WiFi станции без файлов UI](https://github.com/KirinDenis/owlos/blob/master/OWLOSResource/images/owlos_scheme_WiFISTusageUintClient.png)
+![OWLOS в режиме WiFi станции без файлов UI](https://github.com/KirinDenis/owlos/blob/master/OWLOSResource/images/owlos_scheme_WiFISTusageUintClient.jpg)
 
 5. Смешанный режим, OWLOS одновременно и WiFi точка доступа и WiFi рабочая станция, файлы UI находятся в SPIFFS ESP8266 - клиент любое WiFi устройство с браузером. У клиента есть два канала доступа к OWLOS. Клиент может подключатся на прямую с OWLOS точке доступа в случае отсутствия WiFi роутора или каких либо проблем с локальной сетью. (Работает медленно из за необходимость передавать файлы UI со стороны OWLOS.
 
