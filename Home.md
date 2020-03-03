@@ -5,7 +5,7 @@ OWLOS includes:
 - [RESTful, MQTT, OTA protocols supporting](#Supporting-protocols)
 - [Built-in script programming language](#Built-in-script-programming-language)
 - [Multitasking](#Multitasking)
-- [Cross-platform user interface (UI)](#UI)
+- [Cross-platform user interface (UI)](#Cross-platform-user-interface)
 - [Architecture based on device's drivers](#Architecture-based-on-device-drivers)
 
 [Features](Features-EN) | [Easy Installation](How-to-install-EN) | [Usages Modes](Usage-modes-RU) | [License](https://github.com/KirinDenis/owlos/blob/master/LICENSE)
