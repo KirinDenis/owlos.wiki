@@ -7,7 +7,7 @@ OWLOS сетевая операционная система для микрок
 - графический интерфейс (UI). 
 - Драйвера устройств. 
 
-[Простая установка](How-to-install-RU) | [Режимы работы](Usage-modes-RU) | [Лицензия](https://github.com/KirinDenis/owlos/blob/master/LICENSE)
+[Основные приимущества](Features-RU) | [Простая установка](How-to-install-RU) | [Режимы работы](Usage-modes-RU) | [Лицензия](https://github.com/KirinDenis/owlos/blob/master/LICENSE)
 
 ### Open Source  
 ## Свободное программное обеспечение 
