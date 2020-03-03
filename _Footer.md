@@ -1,1 +1,1 @@
- [Engish WiKi](Home-EN) | [Russian WiKi](Home-RU) | [**Source Code**](https://github.com/KirinDenis/owlos) | [Лицензия](https://github.com/KirinDenis/owlos/blob/master/LICENSE)
+**[Engish WiKi](Home-EN) | [Russian WiKi](Home-RU) | [Source Code](https://github.com/KirinDenis/owlos) | [License/Лицензия](https://github.com/KirinDenis/owlos/blob/master/LICENSE)**
