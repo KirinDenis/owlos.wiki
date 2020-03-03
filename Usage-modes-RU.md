@@ -10,7 +10,7 @@ IoT применим во множестве областей - от управ�
 
 # Доступные режимы OWLOS 
 1. OWLOS WiFi в режиме точки доступа, файлы UI находятся в SPIFFS ESP8266 - клиент любое устройство с доступом к WiFi и браузером. (Работает медленно, но клиент не нуждается в подготовке)
-[![OWLOS в режиме WiFi точки доступа с файлами UI](https://github.com/KirinDenis/owlos/blob/master/OWLOSResource/images/owlos_scheme_WiFIAPusage.png)
+[![OWLOS в режиме WiFi точки доступа с файлами UI](https://github.com/KirinDenis/owlos/blob/master/OWLOSResource/images/owlos_scheme_WiFIAPusage.jpg)
 
 2. OWLOS WiFi в режиме точки доступа, файлы UI находятся на стороне клиента - клиент любое устройство с доступом к WiFi и браузером. (Работает быстро, но на стороне клиента должна быть копия всех UI файлов)
 ![OWLOS в режиме WiFi точки доступа без файлов UI](https://github.com/KirinDenis/owlos/blob/master/OWLOSResource/images/owlos_scheme_WiFIAPusageUintClient.png)
