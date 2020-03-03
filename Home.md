@@ -25,7 +25,6 @@ Battle Hamster Script is a simple programming language for developing IoT micro-
 ## Multitasking
 In one microcontroller's Loop() cycle, several micro-programs can be executed. With the ability to control their priority, start, stop and debug execution process. 
 
-### UI
 ## Cross-platform user interface.
 OWLOS package includes cross-platform graphical user interface compatible with Linux, FreeBSD, Windows, MacOS, Android, iOS, and with most other network operating systems.
 
