@@ -7,8 +7,7 @@ OWLOS сетевая операционная система для микрок
 - графический интерфейс (UI). 
 - Драйвера устройств. 
 
-[Простая установка](How-to-install-RU)
-Режимы работы. 
+[Простая установка](How-to-install-RU) | [Режимы работы](Usage-modes-RU) | [Лицензия](https://github.com/KirinDenis/owlos/blob/master/LICENSE)
 
 ### Open Source  
 ## Свободное программное обеспечение 
@@ -37,13 +36,6 @@ c Linux, FreeBSD, Windows, MacOS, Android, iOS и с большинством д
 OWLOS архитектура построена на принципах использования динамических драйверов устройств. Что позволяет изменять схему подключенных к микроконтроллеру устройств и их использования без пере прошивки. 
 
 
-[Лицензия](https://github.com/KirinDenis/owlos/blob/master/LICENSE)
 
-[Возможности](https://github.com/KirinDenis/owlos/wiki/Features-RU)
 
-[Как установить](https://github.com/KirinDenis/owlos/wiki/How-to-install-RU)
-
-Как настроить 
-
-Как пользоватся 
 
