@@ -2,7 +2,7 @@
 # OWLOS
 ### [open source](#Open-Source) network operating system for managing IoT devices.
 OWLOS includes:
-- [RESTful, MQTT, OTA protocols supporting](#Network-protocols)
+- [RESTful, MQTT, OTA protocols supporting](#RESTful,-MQTT,-OTA-protocols-supporting)
 - [Built-in script programming language](#Battle-Hamster-Script)
 - [Multitasking](#Multitasking)
 - [Cross-platform user interface (UI)](#UI)
