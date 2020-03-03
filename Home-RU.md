@@ -1,3 +1,4 @@
+[The documentation in English is here] (https://github.com/KirinDenis/owlos/wiki/Home)
 # OWLOS 
 ### сетевая операционная система с [открытым исходным кодом](#Open-Source) для управления IoT устройствами. 
 OWLOS поддерживает:
