@@ -28,5 +28,5 @@ In one microcontroller's Loop() cycle, several micro-programs can be executed. W
 ## Cross-platform user interface.
 OWLOS package includes cross-platform graphical user interface compatible with Linux, FreeBSD, Windows, MacOS, Android, iOS, and with most other network operating systems.
 
-### Architecture based on device drivers
-OWLOS architecture is built on the principles of using dynamic device drivers. That allows to change the set of phisycal devices connected to the microcontroller, without firmware update.
+## Architecture based on device drivers
+OWLOS architecture is built on the principles of using dynamic device drivers. That allows to change the set of physical devices connected to the microcontroller, without firmware update.
