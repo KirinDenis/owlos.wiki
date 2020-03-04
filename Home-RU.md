@@ -8,7 +8,7 @@ OWLOS поддерживает:
 - [Кросс-платформенный графический интерфейс пользователя (UI)](#UI)
 - [Архитектуру на основе драйверов устройств](#Drivers)
 
-[Основные приимущества](Features-RU) | [Простая установка](How-to-install-RU) | [Режимы работы](Usage-modes-RU) | [Лицензия](https://github.com/KirinDenis/owlos/blob/master/LICENSE)
+[Основные приимущества](Features-RU) | [Простая установка](How-to-install-RU) | [Режимах эксплуатации](Operating-modes-RU) | [Лицензия](https://github.com/KirinDenis/owlos/blob/master/LICENSE)
 
 ### Open Source  
 ## Свободное программное обеспечение 
