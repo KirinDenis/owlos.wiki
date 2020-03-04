@@ -59,7 +59,7 @@ _- Это само собой разумеется, но отметим - OWLOS 
 - IP адрес будет выдан WiFi точкой доступа автоматически, вы можете попытатся изменить его, возможность это сделать зависит от точки доступа и ее настроек
 5. Уровень WiFi сигнала точки доступа, если этот режим включен. 
 
-[OWLOS UI панель индикаторов состояния сети](https://github.com/KirinDenis/owlos/blob/master/OWLOSResource/images/sc_network_indicators.jpg)
+[OWLOS UI панель индикаторов состояния сети](https://raw.githubusercontent.com/KirinDenis/owlos/master/OWLOSResource/images/sc_network_indicators.jpg)
 
 ### Панель индикаторов состояния сети
 При выборе в UI меню "Настройки" определенного OWLOS узла, в правом верхнем углу отображается панель индикаторов состояния сети
@@ -79,7 +79,7 @@ _индикаторы 2 и 3 зеленые - узел в смешанном р�
 4,5,6. Индикаторы состояния RESTful, MQTT, ОТА их описание смотрите в соответствующих разделах (их состояние, в частности, зависит от сотояния индикаторов 1,2,3 - в случае сбоя сначала проверьте доступность WiFi и его режимов)
 
 ### Source Code
-Реализация панели настройки WiFi и панели индикаторов сосотяния сети находится в [файле settingsui.js (function onDeviceLoaded(..)] (https://github.com/KirinDenis/owlos/blob/master/OWLOS/data/settingsui.js#L784)
+Реализация панели настройки WiFi и панели индикаторов сосотяния сети находится в [файле settingsui.js (function onDeviceLoaded(..)](https://github.com/KirinDenis/owlos/blob/master/OWLOS/data/settingsui.js)
 
 !RESTful - ссылки на файлы реализация
 
