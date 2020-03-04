@@ -1,5 +1,5 @@
 # Режимы работы WiFi модуля ESP8266
-![Режимы WiFi](https://github.com/KirinDenis/owlos/blob/master/OWLOSResource/images/owlos_schema_WIFIModes.jpg)
+![Режимы WiFi](https://github.com/KirinDenis/owlos/blob/master/OWLOSResource/images/owlos_scheme_WIFIModes.jpg)
 
 WiFi модуль ESP8266 может работает в трех режимах: 
 - [точки доступа (AP - Access Point)](#Access-Point)
