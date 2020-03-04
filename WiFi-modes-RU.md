@@ -59,7 +59,7 @@ _- Это само собой разумеется, но отметим - OWLOS 
 - IP адрес будет выдан WiFi точкой доступа автоматически, вы можете попытатся изменить его, возможность это сделать зависит от точки доступа и ее настроек
 5. Уровень WiFi сигнала точки доступа, если этот режим включен. 
 
-[OWLOS UI панель индикаторов состояния сети](https://raw.githubusercontent.com/KirinDenis/owlos/master/OWLOSResource/images/sc_network_indicators.jpg)
+![OWLOS UI панель индикаторов состояния сети](https://raw.githubusercontent.com/KirinDenis/owlos/master/OWLOSResource/images/sc_network_indicators.jpg)
 
 ### Панель индикаторов состояния сети
 При выборе в UI меню "Настройки" определенного OWLOS узла, в правом верхнем углу отображается панель индикаторов состояния сети
