@@ -79,9 +79,56 @@ _индикаторы 2 и 3 зеленые - узел в смешанном р�
 4,5,6. Индикаторы состояния RESTful, MQTT, ОТА их описание смотрите в соответствующих разделах (их состояние, в частности, зависит от сотояния индикаторов 1,2,3 - в случае сбоя сначала проверьте доступность WiFi и его режимов)
 
 ### Source Code
-Реализация панели настройки WiFi и панели индикаторов сосотяния сети находится в [файле settingsui.js (function onDeviceLoaded(..)] (https://github.com/KirinDenis/owlos/blob/master/OWLOS/data/settingsui.js#L784)
+Реализация панели настройки WiFi и панели индикаторов состояния сети находится в файле [settingsui.js (function onDeviceLoaded(..)] (https://github.com/KirinDenis/owlos/blob/master/OWLOS/data/settingsui.js#L784)
 
-!RESTful - ссылки на файлы реализация
+### RESTful 
+## RESTful API для управления режимами WiFi модуля
+
+
+
+| RESTful API | Описание |
+| --- | --- |
+| /getdeviceproperty?id=wifi&property=wifiaccesspointavailable | получить состояние режима WiFi точки доступа (результат: 1 включен, 0 выключен) |
+| /setdeviceproperty?id=wifi&property=wifiaccesspointavailable&value=B | установить состояние WiFi точки доступа (параметр value: 1 включить, 0 выключить)  |
+
+3	wifiaccesspointavailable	true	
+set	get
+4	wifiaccesspointssid	owlnode6366394		set	get
+5	wifiaccesspointpassword	**********		set	get
+6	wifiaccesspointip	192.168.4.1		set	get
+7	wifiavailable	true	
+set	get
+8	wifissid	Palata#13		set	get
+9	wifipassword	*************		set	get
+10	wifiip	192.168.1.10		set	get
+11	wifiisconnected	true	
+set	get
+12	connectedwifissid	Palata#13		set	get
+13	wifirssi	-67		set	get
+14	wifimode	3		set	get
+15	allwifimodes	0:WIFI_OFF;1:WIFI_ST...		set	get
+16	wifistatus	3		set	get
+17	wifistatustostring	WL_CONNECTED		set	get
+18	allwifistatuses	0:WL_IDLE_STATUS;1:W...		set	get
+19	wifinetworkscount	0		set	get
+20	allwifiencryptiontypes	5:ENC_TYPE_WEP;2:ENC...		set	get
+Showing 1 to 20 of 20 enteries
+Previous1Next
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+
+### Source Code
+На стороне OWLOS узла, режимами WiFi модуля управляет драйвер WiFi, файл [UnitProperties.cpp] (https://github.com/KirinDenis/owlos/blob/master/OWLOS/UnitProperties.cpp)
+В UI свойства драйвера WiFi каждого узла находятся в "Настройки/[имя_узла]/Драйверы/WiFi" (Settings/[Node name]/Drivers/WiFi) файлы: 
+- [settingsui.js] (https://github.com/KirinDenis/owlos/blob/master/OWLOS/data/settingsui.js) реализует выборку и отображение таблицы (tablewidget) со свойствами драйвера
+- [devicescore.js] (https://github.com/KirinDenis/owlos/blob/master/OWLOS/data/devicescore.js) реализует получение данных о состоянии драйверов с OWLOS узла 
+- [tablewidget.js] (https://github.com/KirinDenis/owlos/blob/master/OWLOS/data/tablewidget.js) виджет таблицы, в частности используется для визуализации свойств драйверов
+
+Как управлять свойствами драйвера в UI смотрире здесь!ССЫЛКА 
+
 
 
 
