@@ -1,1 +1,1 @@
-Documentation/Документация [Engish](Home) | [Русский](Home-RU) | [Source Code](https://github.com/KirinDenis/owlos) | [License/Лицензия](https://github.com/KirinDenis/owlos/blob/master/LICENSE)
+Documentation [Engish](Home) / [Russian](Home-RU) | [Source Code](https://github.com/KirinDenis/owlos) | [License/Лицензия](https://github.com/KirinDenis/owlos/blob/master/LICENSE)
