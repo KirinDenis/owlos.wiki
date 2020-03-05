@@ -147,6 +147,7 @@ _В UI свойства драйвера WiFi каждого узла наход
 ### Source Code
 ## OWLOS Source Code управляющие WiFi модулем
 На стороне OWLOS узла, режимами WiFi модуля управляет драйвер WiFi, файл [UnitProperties.cpp] (https://github.com/KirinDenis/owlos/blob/master/OWLOS/UnitProperties.cpp)
+
 UI файлы:
 - [settingsui.js] (https://github.com/KirinDenis/owlos/blob/master/OWLOS/data/settingsui.js) реализует панели настройки WiFi, панели индикаторов состояния сети находится в файле [settingsui.js (function onDeviceLoaded(..)], а так же выборку и отображение таблицы (tablewidget) со свойствами драйверов
 - [devicescore.js] (https://github.com/KirinDenis/owlos/blob/master/OWLOS/data/devicescore.js) реализует получение данных о состоянии драйверов из OWLOS узла 
