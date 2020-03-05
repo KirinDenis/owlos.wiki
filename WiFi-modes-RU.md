@@ -104,6 +104,8 @@ _индикаторы 2 и 3 зеленые - узел в смешанном р�
 | [host]/setdeviceproperty?id=wifi&property=**wifiaccesspointip**&value=S | установить IP адрес WiFi точки доступа (параметр value: новый IP)(результат: 1 OK иначе код ошибки) |
 
 ### RESTful API WiFi станции
+| RESTful API | Описание |
+| --- | --- |
 | [host]/getdeviceproperty?id=wifi&property=**wifiavailable**  | получить состояние режима WiFi станции (результат: 1 включена, 0 выключена) |
 | [host]/setdeviceproperty?id=wifi&property=**wifiavailable**&value=B | установить состояние WiFi станции (параметр value: 1 включить, 0 отключить)(результат: 1 OK иначе код ошибки) |
 | [host]/getdeviceproperty?id=wifi&property=**wifissid**  | получить SSID WiFi точки доступа к которой должна подключится OWLOS WiFi станция (результат: SSID или пустая строка) |
@@ -118,6 +120,8 @@ _индикаторы 2 и 3 зеленые - узел в смешанном р�
 | [host]/getdeviceproperty?id=wifi&property=**wifirssi** | получить уровень сигнала WiFi точки доступа к которой подключена OWLOS WiFi станция (результат: уровень сигнала в dBm, чем меньше уровень тем лучше, -77dBm лучше чем -80 dBm, идеальный сигнал -60 dBm .. 65 dBm) |
 
 ### RESTful API WiFi служебные
+| RESTful API | Описание |
+| --- | --- |
 | [host]/getdeviceproperty?id=wifi&property=**wifimode** | получить код текущие режима WiFi модуля (результат: код режима - целочисленное значение) |
 | [host]/getdeviceproperty?id=wifi&property=**allwifimodes** | расшифровать "код режима WiFi модуля" полученный от **wifimode** (результат: 0:WIFI_OFF;1:WIFI_STA;2:WIFI_AP;3:WIFI_AP_STA; где число это "код режима":"расшифровка") |
 | [host]/getdeviceproperty?id=wifi&property=**wifistatus** | получить код WiFi статус (результат: целочисленное значение) |
@@ -125,6 +129,8 @@ _индикаторы 2 и 3 зеленые - узел в смешанном р�
 | [host]/getdeviceproperty?id=wifi&property=**allwifistatuses** | расшифровать код WiFi статуса полученный от **wifistatus** (результат: строка "0:WL_IDLE_STATUS;1:WL_NO_SSID_AVAIL; 2:WL_SCAN_COMPLETED;3:WL_CONNECTED;4:WL_CONNECT_FAILED;5:WL_CONNECTION_LOST;6:WL_DISCONNECTED;" - список значений всех кодов и их строковая расшифровка) |
 
 ### RESTful API WiFi поиск доступных точек доступа
+| RESTful API | Описание |
+| --- | --- |
 | [host]/getdeviceproperty?id=wifi&property=**scanwifinetworks** | запускает поиск всех доступных WiFi точек доступа на стороне узла OWLOS, этот процесс занимает какое то время (результат: код режима - количество найденных WiFi точек доступа, используется как индекс в API ** **) |
 | [host]/getdeviceproperty?id=wifi&property=**wifinetworkscount** | тоже что и  **scanwifinetworks** |
 | [host]/getdeviceproperty?id=wifi&property=**wifinetworksparameters** | получить список свойств всех доступных WiFi точек доступа, вызов возможен после вызова APIs **scanwifinetworks** или **wifinetworkscount** (результат: стока в специальном формате с параметрами или пустая строка в случае ошибки |
