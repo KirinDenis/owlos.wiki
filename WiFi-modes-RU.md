@@ -65,7 +65,7 @@ _- Рекомендуем перезагрузить узел, после изм
 
 
 
-[OWLOS UI панель индикаторов состояния сети](https://raw.githubusercontent.com/KirinDenis/owlos/master/OWLOSResource/images/sc_network_indicators.jpg)
+![OWLOS UI панель индикаторов состояния сети](https://raw.githubusercontent.com/KirinDenis/owlos/master/OWLOSResource/images/sc_network_indicators.jpg)
 
 ### Панель индикаторов состояния сети
 При выборе в UI меню "Настройки" определенного OWLOS узла, в правом верхнем углу отображается панель индикаторов состояния сети
