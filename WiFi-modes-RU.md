@@ -43,8 +43,12 @@ WiFi модуль ESP8266 может работает в четырех режи
 # WiFiUI
 ## Настройка WiFi режимов в UI
 _Примечания:_ 
-_- UI способно одновременно управлять несколькими OWLOS. При этом настройки WiFi доступны для каждой подключенной ноды._
+_- UI способно одновременно управлять несколькими OWLOS. При этом настройки WiFi доступны для каждой подключенной узла._
+
 _- Это само собой разумеется, но отметим - OWLOS доступна для UI только если находится в одной сети. Когда вы меняете настройки WiFi есть риск потерять связь с OWLOS а значит и управление - будьте осторожны. _
+
+_- Рекомендуем перезагрузить узел, после изменения параметров WiFi, в этом случае они быстрее вступят в силу. Используйте кнопку "Reset" в панеле "Свойства узла"_
+
 
 ### Панель настройки режимов WiFi
 Настройки WiFi в UI находятся в разделе меню "Настройки/[имя_узла]/Свойства узла/Свойства WiFi узла" (Settings/[Node name]/Node properties/node WiFi properties)
@@ -58,6 +62,8 @@ _- Это само собой разумеется, но отметим - OWLOS 
 - то же самое произойдет если отключить точку доступа. 
 - IP адрес будет выдан WiFi точкой доступа автоматически, вы можете попытатся изменить его, возможность это сделать зависит от точки доступа и ее настроек
 5. Уровень WiFi сигнала точки доступа, если этот режим включен. 
+
+
 
 [OWLOS UI панель индикаторов состояния сети](https://github.com/KirinDenis/owlos/blob/master/OWLOSResource/images/sc_network_indicators.jpg)
 
@@ -88,32 +94,60 @@ _индикаторы 2 и 3 зеленые - узел в смешанном р�
 
 | RESTful API | Описание |
 | --- | --- |
-| /getdeviceproperty?id=wifi&property=wifiaccesspointavailable | получить состояние режима WiFi точки доступа (результат: 1 включен, 0 выключен) |
-| /setdeviceproperty?id=wifi&property=wifiaccesspointavailable&value=B | установить состояние WiFi точки доступа (параметр value: 1 включить, 0 выключить)  |
+| [host]/getdeviceproperty?id=wifi&property=wifiaccesspointavailable | получить состояние режима WiFi точки доступа (результат: 1 включен, 0 выключен) |
+| [host]/setdeviceproperty?id=wifi&property=wifiaccesspointavailable&value=B | установить состояние WiFi точки доступа (параметр value: 1 включить, 0 выключить)(результат: 1 OK иначе код ошибки) |
 
-3	wifiaccesspointavailable	true	
-set	get
-4	wifiaccesspointssid	owlnode6366394		set	get
-5	wifiaccesspointpassword	**********		set	get
-6	wifiaccesspointip	192.168.4.1		set	get
-7	wifiavailable	true	
-set	get
-8	wifissid	Palata#13		set	get
-9	wifipassword	*************		set	get
-10	wifiip	192.168.1.10		set	get
-11	wifiisconnected	true	
-set	get
-12	connectedwifissid	Palata#13		set	get
-13	wifirssi	-67		set	get
-14	wifimode	3		set	get
-15	allwifimodes	0:WIFI_OFF;1:WIFI_ST...		set	get
-16	wifistatus	3		set	get
-17	wifistatustostring	WL_CONNECTED		set	get
-18	allwifistatuses	0:WL_IDLE_STATUS;1:W...		set	get
-19	wifinetworkscount	0		set	get
-20	allwifiencryptiontypes	5:ENC_TYPE_WEP;2:ENC...		set	get
-Showing 1 to 20 of 20 enteries
-Previous1Next
+| [host]/getdeviceproperty?id=wifi&property=wifiaccesspointssid	 | получить состояние режима WiFi точки доступа (результат: 1 включен, 0 выключен) |
+| [host]/setdeviceproperty?id=wifi&property=wifiaccesspointssid&value=B | установить состояние WiFi точки доступа (параметр value: 1 включить, 0 выключить)(результат: 1 OK иначе код ошибки) |
+
+| [host]/getdeviceproperty?id=wifi&property=wifiaccesspointpassword  | получить состояние режима WiFi точки доступа (результат: 1 включен, 0 выключен) |
+| [host]/setdeviceproperty?id=wifi&property=wifiaccesspointpassword&value=B | установить состояние WiFi точки доступа (параметр value: 1 включить, 0 выключить)(результат: 1 OK иначе код ошибки) |
+
+| [host]/getdeviceproperty?id=wifi&property=wifiaccesspointip  | получить состояние режима WiFi точки доступа (результат: 1 включен, 0 выключен) |
+| [host]/setdeviceproperty?id=wifi&property=wifiaccesspointip&value=B | установить состояние WiFi точки доступа (параметр value: 1 включить, 0 выключить)(результат: 1 OK иначе код ошибки) |
+
+| [host]/getdeviceproperty?id=wifi&property=wifiavailable  | получить состояние режима WiFi точки доступа (результат: 1 включен, 0 выключен) |
+| [host]/setdeviceproperty?id=wifi&property=wifiavailable&value=B | установить состояние WiFi точки доступа (параметр value: 1 включить, 0 выключить)(результат: 1 OK иначе код ошибки) |
+
+| [host]/getdeviceproperty?id=wifi&property=wifissid  | получить состояние режима WiFi точки доступа (результат: 1 включен, 0 выключен) |
+| [host]/setdeviceproperty?id=wifi&property=wifissid&value=B | установить состояние WiFi точки доступа (параметр value: 1 включить, 0 выключить)(результат: 1 OK иначе код ошибки) |
+
+| [host]/getdeviceproperty?id=wifi&property=wifipassword  | получить состояние режима WiFi точки доступа (результат: 1 включен, 0 выключен) |
+| [host]/setdeviceproperty?id=wifi&property=wifipassword&value=B | установить состояние WiFi точки доступа (параметр value: 1 включить, 0 выключить)(результат: 1 OK иначе код ошибки) |
+
+| [host]/getdeviceproperty?id=wifi&property=wifiip  | получить состояние режима WiFi точки доступа (результат: 1 включен, 0 выключен) |
+| [host]/setdeviceproperty?id=wifi&property=wifiip&value=B | установить состояние WiFi точки доступа (параметр value: 1 включить, 0 выключить)(результат: 1 OK иначе код ошибки) |
+
+| [host]/getdeviceproperty?id=wifi&property=wifiisconnected  | получить состояние режима WiFi точки доступа (результат: 1 включен, 0 выключен) |
+| [host]/setdeviceproperty?id=wifi&property=wifiisconnected&value=B | установить состояние WiFi точки доступа (параметр value: 1 включить, 0 выключить)(результат: 1 OK иначе код ошибки) |
+
+| [host]/getdeviceproperty?id=wifi&property=connectedwifissid | получить состояние режима WiFi точки доступа (результат: 1 включен, 0 выключен) |
+| [host]/setdeviceproperty?id=wifi&property=connectedwifissid&value=B | установить состояние WiFi точки доступа (параметр value: 1 включить, 0 выключить)(результат: 1 OK иначе код ошибки) |
+
+| [host]/getdeviceproperty?id=wifi&property=wifirssi | получить состояние режима WiFi точки доступа (результат: 1 включен, 0 выключен) |
+| [host]/setdeviceproperty?id=wifi&property=wifirssi&value=B | установить состояние WiFi точки доступа (параметр value: 1 включить, 0 выключить)(результат: 1 OK иначе код ошибки) |
+
+| [host]/getdeviceproperty?id=wifi&property=wifimode | получить состояние режима WiFi точки доступа (результат: 1 включен, 0 выключен) |
+| [host]/setdeviceproperty?id=wifi&property=wifimode&value=B | установить состояние WiFi точки доступа (параметр value: 1 включить, 0 выключить)(результат: 1 OK иначе код ошибки) |
+
+| [host]/getdeviceproperty?id=wifi&property=allwifimodes | получить состояние режима WiFi точки доступа (результат: 1 включен, 0 выключен) |
+| [host]/setdeviceproperty?id=wifi&property=allwifimodes&value=B | установить состояние WiFi точки доступа (параметр value: 1 включить, 0 выключить)(результат: 1 OK иначе код ошибки) |
+
+| [host]/getdeviceproperty?id=wifi&property=wifistatus | получить состояние режима WiFi точки доступа (результат: 1 включен, 0 выключен) |
+| [host]/setdeviceproperty?id=wifi&property=wifistatus&value=B | установить состояние WiFi точки доступа (параметр value: 1 включить, 0 выключить)(результат: 1 OK иначе код ошибки) |
+
+| [host]/getdeviceproperty?id=wifi&property=wifistatustostring | получить состояние режима WiFi точки доступа (результат: 1 включен, 0 выключен) |
+| [host]/setdeviceproperty?id=wifi&property=wifistatustostring&value=B | установить состояние WiFi точки доступа (параметр value: 1 включить, 0 выключить)(результат: 1 OK иначе код ошибки) |
+
+| [host]/getdeviceproperty?id=wifi&property=allwifistatuses | получить состояние режима WiFi точки доступа (результат: 1 включен, 0 выключен) |
+| [host]/setdeviceproperty?id=wifi&property=allwifistatuses&value=B | установить состояние WiFi точки доступа (параметр value: 1 включить, 0 выключить)(результат: 1 OK иначе код ошибки) |
+
+| [host]/getdeviceproperty?id=wifi&property=wifinetworkscount | получить состояние режима WiFi точки доступа (результат: 1 включен, 0 выключен) |
+| [host]/setdeviceproperty?id=wifi&property=wifinetworkscount&value=B | установить состояние WiFi точки доступа (параметр value: 1 включить, 0 выключить)(результат: 1 OK иначе код ошибки) |
+
+| [host]/getdeviceproperty?id=wifi&property=allwifiencryptiontypes | получить состояние режима WiFi точки доступа (результат: 1 включен, 0 выключен) |
+| [host]/setdeviceproperty?id=wifi&property=allwifiencryptiontypes&value=B | установить состояние WiFi точки доступа (параметр value: 1 включить, 0 выключить)(результат: 1 OK иначе код ошибки) |
+
 |  |  |
 |  |  |
 |  |  |
