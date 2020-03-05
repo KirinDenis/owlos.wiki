@@ -7,9 +7,12 @@
 - [Модуль WiFi в режимах точки доступа и WiFi станции одновременно (WiFi AP и WiFi STA)](#Access-Point-Station)
 - [Модуль WiFi выключен](#WiFi-disable)
 
-[Настройка режимов WiFi модуля из UI](#WiFiUI)
+[Настройка режимов WiFi модуля из UI](#WiFi-UI)
+
 [RESTful API для управления режимами WiFi модуля](#RESTful)
+
 [OWLOS Source Code управляющие WiFi модулем](#Source-Code)
+
 
 ### Access Point
 ## Модуль WiFi в режиме точки доступа (WiFi AP - Access Point)
@@ -44,7 +47,7 @@
 - при помощи встроенного скрипта, через определенный временной интервал или по нажатию на кнопку подключенную к ESP8266.
 - можно изменить файл конфигурации WiFi OWLOS, загрузить его в SPIFFS ESP8266 и нажать "Сброс".
 
-### WiFiUI
+### WiFi UI
 ## Настройка режимов WiFi модуля из UI
 _Примечания:_ 
 _- UI способно одновременно управлять несколькими OWLOS узлами. При этом доступны настройки WiFi каждого узла._
@@ -145,9 +148,6 @@ _В UI свойства драйвера WiFi каждого узла наход
 ## OWLOS Source Code управляющие WiFi модулем
 На стороне OWLOS узла, режимами WiFi модуля управляет драйвер WiFi, файл [UnitProperties.cpp] (https://github.com/KirinDenis/owlos/blob/master/OWLOS/UnitProperties.cpp)
 UI файлы:
-### Source Code
- Реализация панели настройки WiFi и панели индикаторов состояния сети находится в файле [settingsui.js (function onDeviceLoaded(..)] (https://github.com/KirinDenis/owlos/blob/master/OWLOS/data/settingsui.js#L784)
-
 - [settingsui.js] (https://github.com/KirinDenis/owlos/blob/master/OWLOS/data/settingsui.js) реализует панели настройки WiFi, панели индикаторов состояния сети находится в файле [settingsui.js (function onDeviceLoaded(..)], а так же выборку и отображение таблицы (tablewidget) со свойствами драйверов
 - [devicescore.js] (https://github.com/KirinDenis/owlos/blob/master/OWLOS/data/devicescore.js) реализует получение данных о состоянии драйверов из OWLOS узла 
 - [tablewidget.js] (https://github.com/KirinDenis/owlos/blob/master/OWLOS/data/tablewidget.js) виджет таблицы, в частности - используется для визуализации свойств драйверов
