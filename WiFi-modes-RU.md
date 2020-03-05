@@ -94,8 +94,8 @@ _индикаторы 2 и 3 зеленые - узел в смешанном р�
 
 | RESTful API | Описание |
 | --- | --- |
-| [host]/getdeviceproperty?id=wifi&property=wifiaccesspointavailable | получить состояние режима WiFi точки доступа (результат: 1 включен, 0 выключен) |
-| [host]/setdeviceproperty?id=wifi&property=wifiaccesspointavailable&value=B | установить состояние WiFi точки доступа (параметр value: 1 включить, 0 выключить)(результат: 1 OK иначе код ошибки) |
+| [host]/getdeviceproperty?id=wifi&property=**wifiaccesspointavailable** | получить состояние режима WiFi точки доступа (результат: 1 включен, 0 выключен) |
+| [host]/setdeviceproperty?id=wifi&property=**wifiaccesspointavailable**&value=B | установить состояние WiFi точки доступа (параметр value: 1 включить, 0 выключить)(результат: 1 OK иначе код ошибки) |
 | [host]/getdeviceproperty?id=wifi&property=wifiaccesspointssid	 | получить состояние режима WiFi точки доступа (результат: 1 включен, 0 выключен) |
 | [host]/setdeviceproperty?id=wifi&property=wifiaccesspointssid&value=B | установить состояние WiFi точки доступа (параметр value: 1 включить, 0 выключить)(результат: 1 OK иначе код ошибки) |
 | [host]/getdeviceproperty?id=wifi&property=wifiaccesspointpassword  | получить состояние режима WiFi точки доступа (результат: 1 включен, 0 выключен) |
