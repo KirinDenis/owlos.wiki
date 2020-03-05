@@ -31,7 +31,7 @@ WiFi модуль ESP8266 может работает в четырех режи
 - вы можете строить сети с разветвленной топологией используя ESP8266 "связанные" друг с другом режимами AP-STA-STA-AP. ESP8266 в режиме станции и подключенная к другой ESP8266 в режиме точки доступа, может является точкой доступа для другой ESP8266.
 - ESP8266 в режиме точки доступа может использоваться как "аварийный" канал связи. Например если вы используете множество ESP8266 в вашем IoT проекте подключенные через роутер. В случае сбоя роутера или локальной сети - у вас остается канал связи с каждой ESP8266 и вы не потеряете контроль над системой в целом. 
 
-# WiFi-disable
+### WiFi-disable
 ## WiFi выключен
 На самом деле этот режим вполне не лишен смысла. Дело в том что вы можете настроить драйвера устройств OWLOS и управляющий скрипт, после чего отключить модуль WiFi вовсе. Это дает определенный ряд преимуществ:
 - вы разгружаете CPU ESP8266, нет необходимости обрабатывать стек сетевых протоколов и обслуживать канал связи. 
@@ -40,7 +40,7 @@ WiFi модуль ESP8266 может работает в четырех режи
 - при помощи встроенного скрипта, например через определенный временной интервал или по нажатию на физическую кнопку подключенную к ESP8266.
 - можно изменить файл настроек OWLOS, загрузить его через USB или RX/TX в устройство и перезагрузить его. 
 
-# WiFiUI
+### WiFiUI
 ## Настройка WiFi режимов в UI
 _Примечания:_ 
 _- UI способно одновременно управлять несколькими OWLOS. При этом настройки WiFi доступны для каждой подключенной узла._
@@ -90,7 +90,6 @@ _индикаторы 2 и 3 зеленые - узел в смешанном р�
 ### RESTful 
 ## RESTful API для управления режимами WiFi модуля
 
-
 ### RESTful API WiFi точки доступа
 | RESTful API | Описание |
 | --- | --- |
@@ -123,24 +122,27 @@ _индикаторы 2 и 3 зеленые - узел в смешанном р�
 | RESTful API | Описание |
 | --- | --- |
 | [host]/getdeviceproperty?id=wifi&property=**wifimode** | получить код текущие режима WiFi модуля (результат: код режима - целочисленное значение) |
-| [host]/getdeviceproperty?id=wifi&property=**allwifimodes** | расшифровать "код режима WiFi модуля" полученный от **wifimode** (результат: 0:WIFI_OFF;1:WIFI_STA;2:WIFI_AP;3:WIFI_AP_STA; где число это "код режима":"расшифровка") |
+| [host]/getdeviceproperty?id=wifi&property=**allwifimodes** | расшифровать "код режима WiFi модуля" полученный от **wifimode** (результат: 0:WIFI_OFF; 1:WIFI_STA; 2:WIFI_AP; 3:WIFI_AP_STA; где число это "код режима":"расшифровка") |
 | [host]/getdeviceproperty?id=wifi&property=**wifistatus** | получить код WiFi статус (результат: целочисленное значение) |
 | [host]/getdeviceproperty?id=wifi&property=**wifistatustostring** | получить строковое значение WiFi статус (результат: строка со значением) |
-| [host]/getdeviceproperty?id=wifi&property=**allwifistatuses** | расшифровать код WiFi статуса полученный от **wifistatus** (результат: строка "0:WL_IDLE_STATUS;1:WL_NO_SSID_AVAIL; 2:WL_SCAN_COMPLETED;3:WL_CONNECTED;4:WL_CONNECT_FAILED;5:WL_CONNECTION_LOST;6:WL_DISCONNECTED;" - список значений всех кодов и их строковая расшифровка) |
+| [host]/getdeviceproperty?id=wifi&property=**allwifistatuses** | расшифровать код WiFi статуса полученный от **wifistatus** (результат: строка "0:WL_IDLE_STATUS;1:WL_NO_SSID_AVAIL;  2:WL_SCAN_COMPLETED; 3:WL_CONNECTED; 4:WL_CONNECT_FAILED; 5:WL_CONNECTION_LOST; 6:WL_DISCONNECTED;" - список значений всех кодов и их строковая расшифровка) |
 
 ### RESTful API WiFi поиск доступных точек доступа
 | RESTful API | Описание |
 | --- | --- |
 | [host]/getdeviceproperty?id=wifi&property=**scanwifinetworks** | запускает поиск всех доступных WiFi точек доступа на стороне узла OWLOS, этот процесс занимает какое то время (результат: код режима - количество найденных WiFi точек доступа, используется как индекс в API ** **) |
-| [host]/getdeviceproperty?id=wifi&property=**wifinetworkscount** | тоже что и  **scanwifinetworks** |
+| [host]/getdeviceproperty?id=wifi&property=**wifinetworkscount** | возвращает количество найденных WiFi точек доступа предыдущим вызовом API  **scanwifinetworks** (результат: количество найденых или ноль если API **scanwifinetworks** не был вызвана предварительно |
 | [host]/getdeviceproperty?id=wifi&property=**wifinetworksparameters** | получить список свойств всех доступных WiFi точек доступа, вызов возможен после вызова APIs **scanwifinetworks** или **wifinetworkscount** (результат: стока в специальном формате с параметрами или пустая строка в случае ошибки |
 | [host]/getdeviceproperty?id=wifi&property=**allwifiencryptiontypes** | получить список всех типов шифрования WiFi точек доступа, используется с API **wifinetworksparameters** если необходимо визуализировать типы шифрования (перевести из числового представления в строковое) (результат: 1 включен, 0 выключен) |
-ошибки) |
 
+
+_необходимо сначала вызвать API **scanwifinetworks**, подождать результат, если он не ноль вызвать API **wifinetworksparameters**. При этом API **wifinetworkscount** можно использовать как индикатор того что поиск WiFi точек доступа уже осуществлялся ранее, тогда результат этой API не ноль._
+
+_В UI свойства драйвера WiFi каждого узла находятся в "Настройки/[имя_узла]/Драйверы/WiFi" (Settings/[Node name]/Drivers/WiFi)_ 
 
 ### Source Code
 На стороне OWLOS узла, режимами WiFi модуля управляет драйвер WiFi, файл [UnitProperties.cpp] (https://github.com/KirinDenis/owlos/blob/master/OWLOS/UnitProperties.cpp)
-В UI свойства драйвера WiFi каждого узла находятся в "Настройки/[имя_узла]/Драйверы/WiFi" (Settings/[Node name]/Drivers/WiFi) файлы: 
+UI файлы:
 - [settingsui.js] (https://github.com/KirinDenis/owlos/blob/master/OWLOS/data/settingsui.js) реализует выборку и отображение таблицы (tablewidget) со свойствами драйвера
 - [devicescore.js] (https://github.com/KirinDenis/owlos/blob/master/OWLOS/data/devicescore.js) реализует получение данных о состоянии драйверов с OWLOS узла 
 - [tablewidget.js] (https://github.com/KirinDenis/owlos/blob/master/OWLOS/data/tablewidget.js) виджет таблицы, в частности используется для визуализации свойств драйверов
