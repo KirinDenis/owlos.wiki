@@ -1,5 +1,5 @@
 # Описание UI
-![Dashboard](https://github.com/KirinDenis/owlos/blob/master/OWLOSResource/images/owlos_scheme_ui.jpg)
+![OWLOS UI](https://github.com/KirinDenis/owlos/blob/master/OWLOSResource/images/owlos_scheme_ui.jpg)
  
 
 
