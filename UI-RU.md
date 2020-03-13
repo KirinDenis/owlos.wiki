@@ -41,11 +41,14 @@ OWLOS UI - реализовано как отдельное  [Веб-прило�
 
 **Кнопка выбора режимов просмотра/редактирования**
 Позволяет переключать виджеты между режимами - просмотр и редактирования. В режиме редактирования можно [менять 
-свойства виджетов](https://github.com/KirinDenis/owlos/wiki/Widgets-RU). 
+свойства виджетов](https://github.com/KirinDenis/owlos/wiki/Widgets-RU) и [удалять виджеты](https://github.com/KirinDenis/owlos/wiki/Widgets-RU). 
+
+![add widget](https://github.com/KirinDenis/owlos/blob/master/OWLOSResource/images/widgets_edit_mode.jpg)
 
 **Кнопка добавить виджет**
+Открывает диалог [добавления нового виджета](https://github.com/KirinDenis/owlos/wiki/Widgets-RU).
+
 ![add widget](https://github.com/KirinDenis/owlos/blob/master/OWLOSResource/images/ui_add_widget.jpg)
-Открывает диалог добавления нового [виджета](https://github.com/KirinDenis/owlos/wiki/Widgets-RU).
 
 ### Пункт меню - Узлы
 Управления узлами подключенными к UI. 
