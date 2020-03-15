@@ -18,7 +18,7 @@
   - в Arduino Studio меню File\Preferenses -> Addition board managers -> http://arduino.esp8266.com/stable/package_esp8266com_index.json (ВНИМАНИЕ версии 2.5.0)
   - в Arduino Studio menu Tools\Board->Board manager найдите и установите ESP8266 community (https://github.com/esp8266/Arduino)
   * больше информации здесь: https://github.com/wemos/Arduino_D1
-  - возьмите библиотеки из этой папки: https://github.com/KirinDenis/owlos/tree/master/OWLOS/libraries, распакуйте их содержимое и поместит в папку [Arduino/Libraries]
+  - возьмите библиотеки из этой папки: https://github.com/KirinDenis/owlos/tree/master/OWLOS/libraries, распакуйте их содержимое и поместите в папку [Arduino/Libraries]
   - скомпилируйте и загрузите OWLOS firmware в ваш микроконтроллер. 
   * после загрузки:  
     - откройте Serial Monitor в Arduino Studio меню Tools (если в нем "мусор", проверьте скорость порта справа внизу, должна быть 115200)
