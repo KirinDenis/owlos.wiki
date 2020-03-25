@@ -16,7 +16,7 @@ non-commercial use. Distributed in accordance with the free and open source soft
 
 ## Supporting protocols.
 - RESTful server provides full-featured APIs for managing OWLOS IoT devices.
-- MQTT agent publish IoT data on the broker.
+- MQTT agents publish IoT data on the broker.
 - OTA allows to update OWLOS over the network.
 
 ## Built-in programming language
