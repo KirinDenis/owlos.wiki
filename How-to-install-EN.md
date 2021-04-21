@@ -2,13 +2,13 @@
 
 if your board based on ESP8266, please use -> [ESP8266 prepared assembly](https://github.com/KirinDenis/owlos/tree/ESP8266_Build)
 
-1. install [PlatformIO IDE](https://platformio.org/)
+1. Install [PlatformIO IDE](https://platformio.org/)
 
-2. install COM port drivers for your board
+2. Install COM port drivers for your board
 
-3. in PlatformIO open OWLOS workspace 
+3. In PlatformIO open OWLOS workspace 
 
-4. setup your build configuration in [config.h](https://github.com/KirinDenis/owlos/blob/master/OWLOS/src/src/config.h) file
+4. Setup your build configuration in [config.h](https://github.com/KirinDenis/owlos/blob/master/OWLOS/src/src/config.h) file
 
    4.1. Select WiFi Mode [Access Point, Station or both Access Point and Station](https://github.com/KirinDenis/owlos/wiki/%D0%9Eperating-modes-RU)
    DEFAULT_WIFI_ACCESS_POINT_AVAILABLE 1 Access Point mode is on
@@ -24,9 +24,9 @@ if your board based on ESP8266, please use -> [ESP8266 prepared assembly](https:
 
    4.6  Enable USE_OTA_SERVICE for on upload OWLOS firmware "Over The Air" with use PlatformIO
 
-   4.7  Enable USE_MQTT for on MQTT client
+   4.7  Enable USE_MQTT for on MQTT client (not supported for ESP8266)
 
-   4.7.1 At OWLOS/drivers/NetworkDriver.cpp use DEFAULT_MQTT_nnn to setup MQTT client connection parameters
+   4.7.1 At OWLOS/drivers/NetworkDriver.cpp use DEFAULT_MQTT_nnn defines to setup MQTT client connection parameters
 
    4.8  Enable USE_UART for on build-in AT+ UART command interface
 
@@ -36,3 +36,16 @@ if your board based on ESP8266, please use -> [ESP8266 prepared assembly](https:
 
 5. build and upload OWLOS firmware to your board
 
+   5.1 If you use OWLOS with WiFi module at Access Point mode - from your desktop or phone, scan available Access Point and select DEFAULT_WIFI_ACCESS_POINT_SSID. Open browser, and at address string navigate to http://192.168.4.1 or https://192.168.4.1 (if you use HTTPS server). OWLOS default page will be showed.
+
+   5.2 If you use OWLOS with WiFi module at station mode, you need to know IP address of OWLOS at your local network. You can do it at two ways:
+       - Open your router admin page and look connected OWLOS WiFi stations at client list.
+       - Enable OWLOS Debug Mode and see the IP address at PlatformIO Terminal out.
+       When you know local IP address, navigate your browser here. Like example http://192.168.1.100, OWLOS default page will be showed.
+
+   5.3 If you disable WiFi features, you can use UART AT+ commands at PlatformIO terminal, or use OWLOS IoT Ecosystem Browser to communicate with                          
+
+
+
+   
+   
