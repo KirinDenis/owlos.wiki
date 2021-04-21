@@ -43,7 +43,14 @@ if your board based on ESP8266, please use -> [ESP8266 prepared assembly](https:
        - Enable OWLOS Debug Mode and see the IP address at PlatformIO Terminal out.
        When you know local IP address, navigate your browser here. Like example http://192.168.1.100, OWLOS default page will be showed.
 
-   5.3 If you disable WiFi features, you can use UART AT+ commands at PlatformIO terminal, or use OWLOS IoT Ecosystem Browser to communicate with                          
+   5.3 If you disable WiFi features, you can use UART AT+ commands at PlatformIO terminal, or use OWLOS IoT Ecosystem Browser to communicate with.
+
+   5.4 When you WiFi connection with OWLOS Thing is setup, and you know IP address, you can configure OWLOS Web UX for work with it. For to do this:
+       - Going to OWLOS/data/ folder and open [restclient.js](https://github.com/KirinDenis/owlos/blob/master/OWLOS/data/restclientcore.js) file
+       - At this file change "var boardhost =" to your IP address value.
+       - Then just open index.html file local at your browser
+
+   5.5 You can pack and upload configured OWLOS Web UX files to your OWLOS Thing, in this way OWLOS switch to stand alone Web Server with Web UX.
 
 
 
