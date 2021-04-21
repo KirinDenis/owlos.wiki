@@ -1,5 +1,10 @@
 ### How to build
 
+_We know that the world of the IoT ecosystem is endless. It is filled with things of different shapes and sizes, sometimes very exotic._
+_For this reason, we make the OWLOS Thing firmware as polymorphic and flexible as possible. You can think of OWLOS Thing as a constructor. And every time you need a new IoT thing, you take OWLOS and assembling your new thing for yourself._
+
+Below, we provide instructions on what parts of the constructor we have for assembling IoT things and launching the thing to the IoT ecosystem. 
+
 if your board based on ESP8266, please use -> [ESP8266 prepared assembly](https://github.com/KirinDenis/owlos/tree/ESP8266_Build)
 
 1. Install [PlatformIO IDE](https://platformio.org/)
