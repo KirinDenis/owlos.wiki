@@ -55,8 +55,28 @@ if your board based on ESP8266, please use -> [ESP8266 prepared assembly](https:
        - At this file change "var boardhost =" to your IP address value.
        - Then just open index.html file local at your browser
 
-   5.5 You can pack and upload configured OWLOS Web UX files to your OWLOS Thing, in this way OWLOS switch to stand alone Web Server with Web UX.
+   5.5 You can pack and upload configured OWLOS Web UX files to your OWLOS Thing, in this way OWLOS switch to stand alone Web Server with Web UX. After connecting OWLOS/data WebUX to ESP32 [5.4](the ESP32 IP is required in restclient.js), you need to do the following (Windows only):
 
+   5.5.1 Install the 7z.exe archiver (it allows you to create .gz archives)
+
+   5.5.2 Specify the path to 7z.exe in the System Path or remember the absolute path. In our case, this is "D:\7Zip\7z.exe"
+
+   5.5.3 Open the file OWLOS\compile_UI_only.bat and correct the path to 7z.exe as required.
+
+   5.5.4 Run OWLOS\compile_UI_only.bat, this will pack all the necessary WebUX files from OWLOS\  data folder to OWLOS\data\CompressedFull
+
+   5.5.5 Several packed archives at OWLOS\data\CompressedPackOne folder:
+    - index.html.gz
+    - owlos.css.gz
+    - owlos.js.gz
+
+   5.5.6 Using the WebUX you configured 5.4, go to the Node\Files menu and Upload these three files to your ESP32.
+
+   5.5.7 Navigate to http://(your ESP32 IP) in your browser - this should load OWLOS WebUX from ESP32. And you no need more to use OWLOS/data local     WebUX files. Now ESP32 is stand alone IoT thing with WebUX.
+
+   5.5.8 If you don't want to deal with packing files, start with  5.5.6, just upload three archives to ESP32, but in this case, each time you will have to enter the IP address of ESP32.
+
+   5.5.9 If you want to connect ESP32 with the built-in WebUX from the Internet (which is possible, but very dangerous, only as an experiment) - specify the external address in the restclient.js
 
 
    
